@@ -1,0 +1,10 @@
+System configuration settings and parameters.
+Please configure git credentials before proceeding with deployment.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit sed.
+Eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Ut enim ad minim veniam quis nostrud exercitation ullamco.
+Laboris nisi ut aliquip ex ea commodo consequat duis aute.
+Irure dolor in reprehenderit in voluptate velit esse cillum.
+Dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat.
+Non proident sunt in culpa qui officia deserunt mollit anim.
+Id est laborum sed do eiusmod tempor incididunt ut labore.
